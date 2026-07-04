@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinTrack Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        💰 <span>FinTrack Pro</span>
+    </div>
+
+    <div class="header-buttons">
+
+        <button id="themeBtn">
+            🌙 Dark Mode
+        </button>
+
+        <button id="resetBtn">
+            🔄 Reset
+        </button>
+
+    </div>
+
+</header>
+
+<section class="profile">
+
+    <h2>👤 Profile</h2>
+
+    <input
+        type="text"
+        id="username"
+        placeholder="Enter Your Name">
+
+    <select id="currency">
+
+        <option value="$">USD ($)</option>
+        <option value="₹">INR (₹)</option>
+        <option value="€">EUR (€)</option>
+        <option value="£">GBP (£)</option>
+        <option value="¥">JPY (¥)</option>
+
+    </select>
+
+    <button id="saveProfile">
+        Save Profile
+    </button>
+
+</section>
+
+<section class="dashboard">
+
+    <div class="card">
+
+        <h3>Total Balance</h3>
+
+        <h1 id="balance">
+            $0
+        </h1>
+
+    </div>
+
+    <div class="card income">
+
+        <h3>Total Income</h3>
+
+        <h2 id="income">
+            $0
+        </h2>
+
+    </div>
+
+    <div class="card expense">
+
+        <h3>Total Expense</h3>
+
+        <h2 id="expense">
+            $0
+        </h2>
+
+    </div>
+
+</section>
+
+<section class="addTransaction">
+
+    <h2>Add Transaction</h2>
+
+    <input
+        type="text"
+        id="text"
+        placeholder="Transaction Name">
+
+    <input
+        type="number"
+        id="amount"
+        placeholder="Amount">
+
+    <select id="type">
+
+        <option value="income">
+            Income
+        </option>
+
+        <option value="expense">
+            Expense
+        </option>
+
+    </select>
+
+    <button id="addBtn">
+        Add Transaction
+    </button>
+
+</section>
+
+<section class="filters">
+
+    <button class="filter active" data-filter="all">
+        All
+    </button>
+
+    <button class="filter" data-filter="income">
+        Income
+    </button>
+
+    <button class="filter" data-filter="expense">
+        Expense
+    </button>
+
+</section>
+
+<section class="history">
+
+    <h2>Transaction History</h2>
+
+    <ul id="transactionList">
+
+    </ul>
+
+</section>
+
+<section class="chartSection">
+
+    <h2>Cash Flow Chart</h2>
+
+    <canvas id="myChart">
+
+    </canvas>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 FinTrack Pro
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
